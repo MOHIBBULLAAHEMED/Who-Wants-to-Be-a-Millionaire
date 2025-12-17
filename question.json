@@ -1,0 +1,87 @@
+[
+  {
+    "question": "Which is the largest ocean in the world?",
+    "options": ["A. Atlantic", "B. Indian", "C. Pacific", "D. Arctic"],
+    "answer": "C"
+  },
+  {
+    "question": "In which direction does the Sun rise?",
+    "options": ["A. West", "B. North", "C. South", "D. East"],
+    "answer": "D"
+  },
+  {
+    "question": "What is called the brain of the computer?",
+    "options": ["A. RAM", "B. Monitor", "C. CPU", "D. Keyboard"],
+    "answer": "C"
+  },
+  {
+    "question": "How many seasons are there in Bangladesh?",
+    "options": ["A. 4", "B. 5", "C. 6", "D. 7"],
+    "answer": "C"
+  },
+  {
+    "question": "What type of language is Python?",
+    "options": [
+      "A. Low-level",
+      "B. Machine language",
+      "C. High-level",
+      "D. Assembly"
+    ],
+    "answer": "C"
+  },
+  {
+    "question": "On which river is the Padma Bridge located?",
+    "options": ["A. Jamuna", "B. Meghna", "C. Padma", "D. Teesta"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a Python data type?",
+    "options": ["A. Array", "B. Pointer", "C. List", "D. Structure"],
+    "answer": "C"
+  },
+  {
+    "question": "Which country first sent humans to the Moon?",
+    "options": ["A. China", "B. Russia", "C. India", "D. United States"],
+    "answer": "D"
+  },
+  {
+    "question": "What is the full form of HTML?",
+    "options": [
+      "A. High Text Machine Language",
+      "B. Hyper Text Markup Language",
+      "C. Hyper Transfer Markup Language",
+      "D. High Transfer Machine Language"
+    ],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is an operating system?",
+    "options": ["A. MS Word", "B. Google Chrome", "C. Windows", "D. Python"],
+    "answer": "C"
+  },
+  {
+    "question": "The word 'Algorithm' is derived from which language?",
+    "options": ["A. Greek", "B. Latin", "C. Arabic", "D. Persian"],
+    "answer": "C"
+  },
+  {
+    "question": "TCP/IP belongs to which layer of protocols?",
+    "options": ["A. Application", "B. Transport", "C. Network", "D. Data Link"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a Relational Database?",
+    "options": ["A. MongoDB", "B. Firebase", "C. MySQL", "D. Redis"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is an immutable data type in Python?",
+    "options": ["A. List", "B. Dictionary", "C. Set", "D. Tuple"],
+    "answer": "D"
+  },
+  {
+    "question": "In which year did Bangladesh gain independence?",
+    "options": ["A. 1969", "B. 1970", "C. 1971", "D. 1972"],
+    "answer": "C"
+  }
+]
